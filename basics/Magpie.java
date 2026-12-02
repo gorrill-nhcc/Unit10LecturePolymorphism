@@ -30,6 +30,10 @@ public class Magpie extends Animal {
                 + getPositionY() + ") [altitude: " + altitude + "m]");
     }
 
+    public void honk() {
+        System.out.println("honk");
+    }
+
     @Override
     public void speak() {
         squawkCount++;

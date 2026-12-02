@@ -24,5 +24,7 @@ public abstract class Animal extends Entity implements Movable {
         this.name = name;
     }
 
+    
+
     public abstract void speak();
 }

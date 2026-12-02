@@ -9,6 +9,10 @@ public class Car extends Entity implements Movable {
 
     private int fuel;
 
+    public void honk(){
+        System.out.println("honk");
+    }
+
     public Car(int positionX, int positionY) {
         this(positionX, positionY, 100);
     }

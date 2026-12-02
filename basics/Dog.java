@@ -3,7 +3,7 @@ package basics;
 /**
  * A dog that wags its tail when moving and barks when speaking.
  */
-public class Dog extends Animal {
+public class Dog extends Animal{
     private static final int SPEED = 2;
 
     private int tailWags;
@@ -11,6 +11,10 @@ public class Dog extends Animal {
 
     public Dog(int positionX, int positionY, String name) {
         super(positionX, positionY, name);
+    }
+
+    public void honk() {
+        System.out.println("honk");
     }
 
     public int getTailWags() {
